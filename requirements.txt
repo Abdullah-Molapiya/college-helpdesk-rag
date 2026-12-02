@@ -1,0 +1,10 @@
+pypdf
+langchain-text-splitters
+sentence-transformers
+chromadb
+fastapi
+uvicorn
+pandas
+ollama
+streamlit
+requests

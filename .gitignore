@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+chroma_db/
+unanswered_log.csv
+# Do not publish college documents (privacy/copyright)
+data/*.pdf
+data/*.txt
+data/*.md

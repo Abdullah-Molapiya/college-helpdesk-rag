@@ -1,0 +1,10 @@
+# Format:  question | yes   (the answer is in the documents)   or   question | no   (it is not)
+# The "yes" questions below worked on the SDBI handbook. Add 4-5 more of your own
+# (check each answer against the PDF first) and keep a few "no" questions.
+What is the minimum attendance required? | yes
+What are the subjects in Semester III? | yes
+What are the placement eligibility rules? | yes
+What is today's weather? | no
+Who won the cricket world cup? | no
+How to cook pasta? | no
+When is IPL in SDBI? | no
